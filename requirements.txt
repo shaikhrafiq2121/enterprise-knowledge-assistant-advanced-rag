@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+chromadb
+faiss-cpu
+rank-bm25
+sentence-transformers
+pypdf
+docx2txt
+tiktoken
+python-dotenv
+openai

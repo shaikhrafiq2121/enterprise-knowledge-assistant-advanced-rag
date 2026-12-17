@@ -1,0 +1,12 @@
+{
+  "embedding_model": "text-embedding-3-small",
+  "llm_model": "gpt-4o-mini",
+  "vector_db": "chroma",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "top_k_vector": 10,
+  "top_k_bm25": 10,
+  "top_k_rerank": 5,
+  "documents_path": "data",
+  "vector_db_path": "db/chroma_db"
+}
