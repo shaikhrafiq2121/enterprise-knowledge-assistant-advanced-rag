@@ -1,4 +1,4 @@
-Employee Knowledge Assistant with Advanced RAG:
+[Employee Knowledge Assistant with Advanced RAG:
 
 Problem Statement 
 The Employee Knowledge Assistant is an enterprise-style Retrieval Augmented Generation (RAG) application that enables employees to ask questions about company policies and receive accurate, document-grounded answers.
@@ -390,4 +390,4 @@ Performance depends on document quality.
 Vector database is stored locally.
 No authentication mechanism.
 No multi-user session support.
-Employee Knowledge Assistant using Advanced Retrieval Augmented Generation (RAG) for enterprise document intelligence.  
+Employee Knowledge Assistant using Advanced Retrieval Augmented Generation (RAG) for enterprise document intelligence.  ](https://github.com/shaikhrafiq2121/enterprise-knowledge-assistant-advanced-rag)
