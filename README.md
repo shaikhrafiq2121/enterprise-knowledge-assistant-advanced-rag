@@ -382,7 +382,8 @@ Restricts responses to retrieved document content and returns a fallback message
 
 Local Document-Based Architecture
 Uses internal company documents as the sole knowledge source, ensuring privacy and secure access to information.
-
+Refer below stream lit URL to access and test the application 
+https://enterprise-knowledge-assistant-advanced-rag-trci6oxrt7giqhg3xu.streamlit.app/ 
 Limitations
 Answers are limited to information contained in uploaded documents.
 OCR is not implemented for scanned PDFs.
